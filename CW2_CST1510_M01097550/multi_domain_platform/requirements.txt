@@ -1,0 +1,23 @@
+# Multi-Domain Intelligence Platform - Requirements
+# Python 3.9+
+
+# Core framework
+streamlit>=1.28.0
+
+# Database (SQLite is included with Python)
+# No additional packages needed for SQLite
+
+# Password hashing (for production use)
+bcrypt>=4.0.1
+
+# Optional: For enhanced AI integration
+# openai>=1.0.0
+# anthropic>=0.8.0
+
+# Optional: Data visualization
+pandas>=2.0.0
+plotly>=5.17.0
+matplotlib>=3.7.0
+
+# Optional: Additional utilities
+python-dotenv>=1.0.0
